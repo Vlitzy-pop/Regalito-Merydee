@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Regalitos</title>
+
+<!-- Fuentes -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barriecito&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gamja+Flower&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background-image: url('Hoja_de_papel.jpg'); /* fondo opcional */
+    background-size: cover;
+    background-position: center;
+    font-family: 'Gamja Flower', sans-serif;
+    color: #000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Animación fade-in para todo el contenido */
+  .fade-in {
+    opacity: 0;
+    animation: aparecer 3s forwards; /* duración 3s */
+  }
+
+  @keyframes aparecer {
+    to {
+      opacity: 1;
+    }
+  }
+
+  h1 {
+    font-family: 'Barriecito', cursive;
+    font-size: 3rem;
+    text-transform: uppercase;
+    color: #c00000;
+    margin: 0 0 10px 0;
+  }
+
+  p.subtitle {
+    font-family: 'Gamja Flower', sans-serif;
+    font-size: 1.8rem;
+    margin: 0 0 30px 0;
+    color: #000;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 150px);
+    grid-template-rows: repeat(2, 150px);
+    gap: 10px; /* espacio entre cuadros */
+    justify-content: center;
+    align-items: center;
+  }
+
+  .grid-item {
+    width: 150px;
+    height: 150px;
+    border: 3px solid #c00000; /* borde rojo */
+    border-radius: 15px; /* borde redondo */
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f2efe9;
+    cursor: pointer; /* cursor de puntero siempre */
+  }
+
+  .grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* cubre todo el cuadro */
+  }
+
+  .btn {
+    display: inline-block;
+    text-align: center;
+    font-family: 'Atma', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 100px;
+    padding: 6px 18px;
+    border: 3px solid #c00000;
+    background: #f2efe9;
+    color: #000;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    cursor: pointer;
+    transition: transform 0.2s;
+    text-decoration: none;
+  }
+
+  .btn-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 12px;
+  }
+
+  .btn-group .btn {
+    margin: 0 4px;
+  }
+   .linea {
+    width: 100%;
+    border-top: 3px dotted #c00000;
+    margin-bottom: 50px;
+  }
+</style>
+</head>
+<body>
+  <div class="fade-in">
+    <h1>ESTO ES PARA TI</h1>
+    <p class="subtitle">Espero que te gusten mucho!</p>
+
+    <div class="grid">
+      <div class="grid-item">
+        <img src="Imagen_logo.png" alt="Imagen 1" onclick="window.location.href='imagenes.html';">
+      </div>
+      <div class="grid-item">
+        <img src="Flores_logo.png" alt="Imagen 2" onclick="window.location.href='florecitas.html';">
+      </div>
+      <div class="grid-item">
+        <img src="Candado_logo.png" onclick="window.location.href='videito.html';" alt="Imagen 3">
+      </div>
+      <div class="grid-item">
+        <img src="Carta_logo.png" onclick="window.location.href='cartita.html';" alt="Imagen 4">
+      </div>
+    </div>
+  </div><br><br>
+<div class="linea"></div>
+
+<!-- Botón VOLVER centrado -->
+<div class="btn-group">
+  <a href="index.html" class="btn">VOLVER</a>
+</div>
+</body>
+</html>

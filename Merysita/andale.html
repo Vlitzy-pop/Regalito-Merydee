@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Andale</title>
+
+<!-- Fuentes -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barriecito&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gamja+Flower&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background-image: url('Hoja_de_papel.jpg'); /* mismo fondo o cambia si quieres */
+    background-size: cover;
+    background-position: center;
+    font-family: 'Gamja Flower', sans-serif;
+    color: #000;
+
+    /* CENTRADO VERTICAL Y HORIZONTAL */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    flex-direction: column;
+  }
+
+  /* Animación fade-in */
+  .fade-in {
+    opacity: 0;
+    animation: aparecer 1.5s forwards;
+  }
+
+  @keyframes aparecer {
+    to {
+      opacity: 1;
+    }
+  }
+
+  .image {
+    width: 200px; /* tamaño de la imagen */
+    margin-bottom: 20px;
+  }
+
+ p.message {
+    font-family: 'Barriecito', cursive;
+    font-size: 3rem;
+    margin-bottom: 30px;
+    color: #c00000; /* letra roja */
+}
+
+  .btn {
+    display: inline-block;
+    text-align: center;
+    font-family: 'Atma', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 100px;
+    padding: 8px 20px;
+    border: 3px solid #c00000;
+    background: #f2efe9;
+    color: #000;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+
+
+</style>
+</head>
+<body>
+  <main class="fade-in">
+    <!-- Imagen arriba -->
+    <img src="Corazoncito.png" alt="Imagen bonita" class="image">
+
+    <!-- Texto debajo -->
+    <p class="message">Prometo que te gustará</p>
+
+    <!-- Botón -->
+    <button class="btn" onclick="window.location.href='index.html';">Intentar de nuevo</button>
+  </main>
+</body>
+</html>

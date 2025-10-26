@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Videito</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barriecito&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gamja+Flower&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atma:wght@600&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    margin: 0;
+    padding: 20px;
+    background-image: url('Hoja_de_papel.jpg');
+    font-family: 'Gamja Flower', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  h1 {
+    font-family: 'Barriecito', cursive;
+    color: #c00000;
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  h2 {
+    font-family: 'Gamja Flower', sans-serif;
+    font-size: 1.5rem;
+    color: #000;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .linea {
+    width: 100%;
+    border-top: 3px dotted #c00000;
+    margin-bottom: 50px;
+  }
+
+  /* Contenedor estilo cartulina */
+  .cartulina {
+    background-color: #fff;
+    border: 3px solid #f5cccc;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px; /* espacio vertical entre elementos */
+    max-width: 800px;
+  }
+
+  /* Estilo del video */
+  .video-container {
+    border: 5px solid #ff6fa3; /* rosa fuerte pastel */
+    border-radius: 15px;
+    overflow: hidden;
+    width: auto;
+    max-width: 600px;
+    display: flex;
+    justify-content: center; /* centra el video horizontalmente */
+  }
+
+  video {
+    height: 500px;  /* altura ajustada */
+    width: auto;
+    display: block;
+  }
+
+  .imagen-abajo {
+    width: 80%;
+    max-width: 500px;
+    border-radius: 12px;
+    margin-top: 20px;
+  }
+
+  /* Estilos para el botón */
+  .btn {
+    display: inline-block;
+    text-align: center;
+    font-family: 'Atma', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 100px;
+    padding: 6px 18px;
+    border: 3px solid #c00000;
+    background: #f2efe9;
+    color: #000;
+    margin: 20px auto;
+    cursor: pointer;
+    transition: transform 0.2s;
+    text-decoration: none;
+  }
+
+  .btn:hover {
+    transform: scale(1.05);
+  }
+</style>
+</head>
+<body>
+
+<h1>Un video para ti</h1>
+<h2>(Siempre estaré para ti)</h2>
+<div class="linea"></div>
+
+<div class="cartulina">
+  <!-- Video -->
+  <div class="video-container">
+    <video controls>
+      <source src="lil_pi.mp4" type="video/mp4">
+      Tu navegador no soporta videos HTML5.
+    </video>
+  </div>
+
+  <!-- Imagen debajo del video -->
+  <img src="mensaje.png" alt="Imagen decorativa" class="imagen-abajo">
+</div><br><br>
+<div class="linea"></div>
+
+<!-- Botón VOLVER centrado -->
+<div class="btn-group">
+  <a href="regalos.html" class="btn">VOLVER</a>
+</div>
+
+</body>
+</html>
